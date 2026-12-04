@@ -42,7 +42,7 @@ scratch; no table or code was copied from another engine
 
 | Type               | Letter                        |
 | ------------------ | ----------------------------- |
-| `k`, `g`           | க                             |
+| `k`, `g`, `G`      | க                             |
 | `c`, `ch`, `s`     | ச                             |
 | `j`                | ஜ                             |
 | `t`, `T`, `d`, `D` | ட                             |
@@ -85,26 +85,26 @@ scratch; no table or code was copied from another engine
 
 ## Ambiguity decisions
 
-| Sound / letter | Decision                                                       | Why                                                                       |
-| -------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| ந / ன / ண      | `n` = ந at word start, ன elsewhere; `N` = ண; `nh` = ந anywhere | Matches Tamil spelling in almost all native words (`naan`, `avan`).       |
-| ந in compounds | `nh`                                                           | `kiLinhochchi` → `கிளிநொச்சி`.                                             |
-| `nth`, `ndh`   | ந்த                                                             | `ainthu` → `ஐந்து`.                                                        |
-| `nd`, `nt`     | ண்ட                                                             | `kaNdi` / `kandi` → `கண்டி`, `vandi` → `வண்டி`.                             |
-| `ndr`, `nr`    | ன்ற                                                             | `nandri` / `nanri` → `நன்றி`, `ondru` → `ஒன்று`.                            |
-| `tr`           | ற்ற                                                             | `kaatru` → `காற்று`, `nEtru` → `நேற்று`.                                    |
-| `ng`, `nk`     | ங்க                                                             | `ilangai` → `இலங்கை`, `thangai` → `தங்கை`. Lone ங is `nG`.                  |
-| `nj`, `nch`    | ஞ்ச                                                             | `konjam` → `கொஞ்சம்`. Lone ஞ is `gn` (`gnaanam` → `ஞானம்`).                  |
-| ட              | `t`, `T`, `d`, `D`                                             | Tamil has no separate voiced letter; `d` is how people type ட (`eppadi`). |
-| த              | `th`, `dh`                                                     | `thamizh`, `mathurai`.                                                    |
-| க, ச, ப        | `k`/`g`, `ch`/`c`/`s`, `p`/`b`                                 | Voiced and unvoiced spellings both map to the one Tamil letter.           |
-| ழ              | `zh`, `z`                                                      | `thamizh`, `thamiz`.                                                      |
-| ற              | `R`                                                            | `aaRu` → `ஆறு`.                                                           |
-| Long vowels    | `aa`/`A`, `ii`/`ee`/`I`, `uu`/`oo`/`U`, `E`/`ae`, `O`          | `ee` and `oo` are the natural spellings of ஈ and ஊ (`veedu`, `poo`).      |
-| Short e / o    | `e`, `o`; long ஏ / ஓ need `E` / `O`                            | Keeps `ee`/`oo` free for ஈ / ஊ.                                           |
-| Grantha        | `j` ஜ, `S` ஸ, `sh` ஷ, `h` ஹ, `ksh` க்ஷ, `sri` ஸ்ரீ                | `s` stays ச, the native letter.                                           |
-| `f`            | ஃப                                                             | The usual Tamil spelling of /f/.                                          |
-| Aytham ஃ       | `q`                                                            | `aqthu` → `அஃது`.                                                         |
+| Sound / letter | Decision                                                       | Why                                                                                                                    |
+| -------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| ந / ன / ண      | `n` = ந at word start, ன elsewhere; `N` = ண; `nh` = ந anywhere | Matches Tamil spelling in almost all native words (`naan`, `avan`).                                                    |
+| ந in compounds | `nh`                                                           | `kiLinhochchi` → `கிளிநொச்சி`.                                                                                          |
+| `nth`, `ndh`   | ந்த                                                             | `ainthu` → `ஐந்து`.                                                                                                     |
+| `nd`, `nt`     | ண்ட                                                             | `kaNdi` / `kandi` → `கண்டி`, `vandi` → `வண்டி`.                                                                          |
+| `ndr`, `nr`    | ன்ற                                                             | `nandri` / `nanri` → `நன்றி`, `ondru` → `ஒன்று`.                                                                         |
+| `tr`           | ற்ற                                                             | `kaatru` → `காற்று`, `nEtru` → `நேற்று`.                                                                                 |
+| `ng`, `nk`     | ங்க                                                             | `ilangai` → `இலங்கை`, `thangai` → `தங்கை`. Lone ங is `nG`.                                                               |
+| `nj`, `nch`    | ஞ்ச                                                             | `konjam` → `கொஞ்சம்`. Lone ஞ is `gn` (`gnaanam` → `ஞானம்`).                                                               |
+| ட              | `t`, `T`, `d`, `D`                                             | Tamil has no separate voiced letter; `d` is how people type ட (`eppadi`).                                              |
+| த              | `th`, `dh`                                                     | `thamizh`, `mathurai`.                                                                                                 |
+| க, ச, ப        | `k`/`g`/`G`, `ch`/`c`/`s`, `p`/`b`                             | Voiced and unvoiced spellings both map to the one Tamil letter. `G` is a key so `gnG` cannot leave a Latin `G` (`ஞ்க்`). |
+| ழ              | `zh`, `z`                                                      | `thamizh`, `thamiz`.                                                                                                   |
+| ற              | `R`                                                            | `aaRu` → `ஆறு`.                                                                                                        |
+| Long vowels    | `aa`/`A`, `ii`/`ee`/`I`, `uu`/`oo`/`U`, `E`/`ae`, `O`          | `ee` and `oo` are the natural spellings of ஈ and ஊ (`veedu`, `poo`).                                                   |
+| Short e / o    | `e`, `o`; long ஏ / ஓ need `E` / `O`                            | Keeps `ee`/`oo` free for ஈ / ஊ.                                                                                        |
+| Grantha        | `j` ஜ, `S` ஸ, `sh` ஷ, `h` ஹ, `ksh` க்ஷ, `sri` ஸ்ரீ                | `s` stays ச, the native letter.                                                                                        |
+| `f`            | ஃப                                                             | The usual Tamil spelling of /f/.                                                                                       |
+| Aytham ஃ       | `q`                                                            | `aqthu` → `அஃது`.                                                                                                      |
 
 ## Escaping Latin text
 
