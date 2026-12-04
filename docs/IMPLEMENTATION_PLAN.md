@@ -551,24 +551,33 @@ export function LanguageSwitcher(props: { label?: string; className?: string }):
 
 ### Tasks
 
-- [ ] `src/context.ts`, `src/LankaProvider.tsx` (memoise context value; `setLocale` validates against `config.locales`, warns in dev, ignores invalid).
-- [ ] `src/hooks.ts`, `src/LanguageSwitcher.tsx` — native `<select>` with `<label>`, each `<option lang="si">සිංහල</option>`.
-- [ ] `syncHtmlLang` via `useEffect` (never during render; SSR-safe).
-- [ ] Mark entry with `"use client"` banner in `tsup.config.ts` (`banner: { js: '"use client";' }`).
-- [ ] peerDependencies `react >=18.3`, `react-dom >=18.3`; devDeps `@testing-library/react`, `@testing-library/user-event`, `jsdom`.
+- [x] `src/context.ts`, `src/LankaProvider.tsx` (memoise context value; `setLocale` validates against `config.locales`, warns in dev, ignores invalid).
+- [x] `src/hooks.ts`, `src/LanguageSwitcher.tsx` — native `<select>` with `<label>`, each `<option lang="si">සිංහල</option>`.
+- [x] `syncHtmlLang` via `useEffect` (never during render; SSR-safe).
+- [x] Mark entry with `"use client"` banner in `tsup.config.ts` (`banner: { js: '"use client";' }`).
+- [x] peerDependencies `react >=18.3`, `react-dom >=18.3`; devDeps `@testing-library/react`, `@testing-library/user-event`, `jsdom`.
 
 ### Tests
 
-- [ ] `useLanka` outside provider throws a readable error.
-- [ ] Uncontrolled: switcher changes locale; formatted output re-renders.
-- [ ] Controlled: `setLocale` calls `onLocaleChange` and does **not** change locale until parent updates prop.
-- [ ] Invalid locale passed to `setLocale` is ignored with dev warning.
-- [ ] `renderToString` works (no `window` access); `<html lang>` updated after mount.
-- [ ] Accessibility: switcher has accessible name (`getByRole("combobox", { name: /language/i })`).
+- [x] `useLanka` outside provider throws a readable error.
+- [x] Uncontrolled: switcher changes locale; formatted output re-renders.
+- [x] Controlled: `setLocale` calls `onLocaleChange` and does **not** change locale until parent updates prop.
+- [x] Invalid locale passed to `setLocale` is ignored with dev warning.
+- [x] `renderToString` works (no `window` access); `<html lang>` updated after mount.
+- [x] Accessibility: switcher has accessible name (`getByRole("combobox", { name: /language/i })`).
+
+### As built
+
+- **Extra API:** `useLanka` also returns `formatRelativeTime`; formatter options are the core option types minus `locale` (`formatNumber` takes `Omit<FormatNumberOptions, "locale">`). `useLanguageSwitcher` also returns `locale` and `setLocale`, and `getSelectProps(props?)` merges your props (your `onChange` runs first). `LankaProviderMissingError` and the option/state types are exported.
+- **Provider rules:** `setLocale` ignores the current locale and unconfigured locales (dev warning). An unconfigured `locale` prop falls back to `config.fallbackLocale`; an unconfigured `initialLocale` to `config.defaultLocale`; if a new config drops the uncontrolled locale, `config.defaultLocale` is used. Switching controlled ↔ uncontrolled warns (ADR-0003). `onLocaleChange` is also called in uncontrolled mode.
+- **Dev warnings** use the literal `process.env.NODE_ENV` (bundlers strip them in production); without `process` they are on.
+- **Peers** stay `^18.3.0 || ^19.0.0` (stricter than `>=18.3`, so a future React 20 is opt-in).
+- **Tests:** Testing Library + user-event in jsdom; SSR test runs in the Node environment (no `window`/`document`). 100 % coverage gate, as in core and unicode.
+- **CI:** new `react-compat` job runs typecheck and tests with React 18.3.1 and 19. Checked locally on both.
 
 ### Exit gate
 
-- Works under React 18.3 and 19 (CI matrix job installs both).
+- [x] Works under React 18.3 and 19 (CI matrix job installs both).
 
 ---
 
