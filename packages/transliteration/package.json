@@ -72,10 +72,16 @@
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
-    "test": "vitest run",
+    "test": "vitest run --coverage",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit -p tsconfig.lib.json && tsc --noEmit",
     "check:package": "publint --strict && attw --pack . --profile node16",
-    "clean": "node -e \"for (const d of ['dist','coverage','.turbo']) require('node:fs').rmSync(d,{recursive:true,force:true})\""
+    "clean": "node -e \"for (const d of ['dist','coverage','.turbo']) require('node:fs').rmSync(d,{recursive:true,force:true})\"",
+    "bench": "vitest bench --run",
+    "report": "node scripts/translit-report.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "fast-check": "4.11.0"
   }
 }
