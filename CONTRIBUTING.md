@@ -28,7 +28,7 @@ pnpm test
 | `pnpm build`                              | Build all packages (Turborepo, cached)                |
 | `pnpm test`                               | Run unit tests in every package                       |
 | `pnpm typecheck`                          | `tsc --noEmit` in every package                       |
-| `pnpm lint`                               | ESLint (type-aware) across the repo                   |
+| `pnpm lint`                               | ESLint (type-aware); run `pnpm build` first           |
 | `pnpm format`                             | Format with Prettier                                  |
 | `pnpm check:packages`                     | `publint` + `@arethetypeswrong/cli` on built packages |
 | `pnpm changeset`                          | Record a release note for changed packages            |
@@ -37,7 +37,7 @@ pnpm test
 Before opening a PR, run the full gate:
 
 ```sh
-pnpm lint && pnpm format:check && pnpm typecheck && pnpm test && pnpm build && pnpm check:packages
+pnpm build && pnpm lint && pnpm format:check && pnpm typecheck && pnpm test && pnpm check:packages
 ```
 
 ## Repository layout
