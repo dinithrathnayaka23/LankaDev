@@ -43,6 +43,15 @@ describe.each(schemes)("$id", (scheme, scriptOnly) => {
     for (const key of keys) expect(key).toMatch(/^[A-Za-z]+$/);
   });
 
+  it("never leaves Latin when longest match splits a key", () => {
+    // If `gn` matches first in `gnG`, the tail `G` must itself be a key. So every letter after
+    // the first in any key must be a key on its own.
+    const keys = new Set(allKeys(scheme));
+    for (const key of keys) {
+      for (const letter of key.slice(1)) expect(keys.has(letter), `${letter} in ${key}`).toBe(true);
+    }
+  });
+
   it("uses the script's virama and single-letter joiners", () => {
     expect(scheme.virama).toBe(scheme.script === "sinhala" ? "\u{0DCA}" : "\u{0BCD}");
     for (const joiner of scheme.joiners) expect(Array.from(joiner)).toHaveLength(1);
