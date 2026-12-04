@@ -1,0 +1,1634 @@
+[
+  {
+    "input": "a",
+    "expected": "அ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "aa",
+    "expected": "ஆ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "A",
+    "expected": "ஆ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "i",
+    "expected": "இ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ii",
+    "expected": "ஈ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ee",
+    "expected": "ஈ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "I",
+    "expected": "ஈ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "u",
+    "expected": "உ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "uu",
+    "expected": "ஊ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "oo",
+    "expected": "ஊ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "U",
+    "expected": "ஊ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "e",
+    "expected": "எ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "E",
+    "expected": "ஏ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ae",
+    "expected": "ஏ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ai",
+    "expected": "ஐ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "o",
+    "expected": "ஒ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "O",
+    "expected": "ஓ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "au",
+    "expected": "ஔ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "q",
+    "expected": "ஃ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ka",
+    "expected": "க",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ga",
+    "expected": "க",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "cha",
+    "expected": "ச",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ca",
+    "expected": "ச",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "sa",
+    "expected": "ச",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ja",
+    "expected": "ஜ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ta",
+    "expected": "ட",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ta",
+    "expected": "ட",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "da",
+    "expected": "ட",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Da",
+    "expected": "ட",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Na",
+    "expected": "ண",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "tha",
+    "expected": "த",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "dha",
+    "expected": "த",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "na",
+    "expected": "ந",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "nha",
+    "expected": "ந",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "nGa",
+    "expected": "ங",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "gna",
+    "expected": "ஞ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "pa",
+    "expected": "ப",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ba",
+    "expected": "ப",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ma",
+    "expected": "ம",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ya",
+    "expected": "ய",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ra",
+    "expected": "ர",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ra",
+    "expected": "ற",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "la",
+    "expected": "ல",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "La",
+    "expected": "ள",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zha",
+    "expected": "ழ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "za",
+    "expected": "ழ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "va",
+    "expected": "வ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "wa",
+    "expected": "வ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Sa",
+    "expected": "ஸ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "sha",
+    "expected": "ஷ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ha",
+    "expected": "ஹ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ksha",
+    "expected": "க்ஷ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "sri",
+    "expected": "ஸ்ரீ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "fa",
+    "expected": "ஃப",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "k",
+    "expected": "க்",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ana",
+    "expected": "அன",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaa",
+    "expected": "கா",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ki",
+    "expected": "கி",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kii",
+    "expected": "கீ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kee",
+    "expected": "கீ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ku",
+    "expected": "கு",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kuu",
+    "expected": "கூ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "koo",
+    "expected": "கூ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ke",
+    "expected": "கெ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kE",
+    "expected": "கே",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kae",
+    "expected": "கே",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kai",
+    "expected": "கை",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ko",
+    "expected": "கொ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kO",
+    "expected": "கோ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kau",
+    "expected": "கௌ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "nandri",
+    "expected": "நன்றி",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "nanri",
+    "expected": "நன்றி",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ondru",
+    "expected": "ஒன்று",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "indru",
+    "expected": "இன்று",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaatru",
+    "expected": "காற்று",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "nEtru",
+    "expected": "நேற்று",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ainthu",
+    "expected": "ஐந்து",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "panthu",
+    "expected": "பந்து",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kandi",
+    "expected": "கண்டி",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "vandi",
+    "expected": "வண்டி",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ilangai",
+    "expected": "இலங்கை",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "thangai",
+    "expected": "தங்கை",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "konjam",
+    "expected": "கொஞ்சம்",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "manchaL",
+    "expected": "மஞ்சள்",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "aksharam",
+    "expected": "அக்ஷரம்",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "lakshmi",
+    "expected": "லக்ஷ்மி",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kiLinhochchi",
+    "expected": "கிளிநொச்சி",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaafi",
+    "expected": "காஃபி",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "aqthu",
+    "expected": "அஃது",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "sri lankaa",
+    "expected": "ஸ்ரீ லங்கா",
+    "category": "clusters",
+    "reviewedBy": null
+  },
+  {
+    "input": "vaNakkam",
+    "expected": "வணக்கம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ammaa",
+    "expected": "அம்மா",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "appaa",
+    "expected": "அப்பா",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thamizh",
+    "expected": "தமிழ்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thamiz",
+    "expected": "தமிழ்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "eppadi",
+    "expected": "எப்படி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "veedu",
+    "expected": "வீடு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paal",
+    "expected": "பால்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kadal",
+    "expected": "கடல்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "pazham",
+    "expected": "பழம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thaNNeer",
+    "expected": "தண்ணீர்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "naan",
+    "expected": "நான்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ingE",
+    "expected": "இங்கே",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "puththagam",
+    "expected": "புத்தகம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "puththakam",
+    "expected": "புத்தகம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "aNNaa",
+    "expected": "அண்ணா",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "akkaa",
+    "expected": "அக்கா",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thambi",
+    "expected": "தம்பி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paatti",
+    "expected": "பாட்டி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thaaththaa",
+    "expected": "தாத்தா",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "saappaadu",
+    "expected": "சாப்பாடு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaapi",
+    "expected": "காபி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "pongal",
+    "expected": "பொங்கல்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kOvil",
+    "expected": "கோவில்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paLLi",
+    "expected": "பள்ளி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "maram",
+    "expected": "மரம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "poo",
+    "expected": "பூ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "naay",
+    "expected": "நாய்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "poonai",
+    "expected": "பூனை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "maadu",
+    "expected": "மாடு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kuthirai",
+    "expected": "குதிரை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paambu",
+    "expected": "பாம்பு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "meen",
+    "expected": "மீன்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaakam",
+    "expected": "காகம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaN",
+    "expected": "கண்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kai",
+    "expected": "கை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaal",
+    "expected": "கால்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thalai",
+    "expected": "தலை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "vaay",
+    "expected": "வாய்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "mookku",
+    "expected": "மூக்கு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaathu",
+    "expected": "காது",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "iraNdu",
+    "expected": "இரண்டு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "moondru",
+    "expected": "மூன்று",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "aaRu",
+    "expected": "ஆறு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ezhu",
+    "expected": "ஏழு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ettu",
+    "expected": "எட்டு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "onpathu",
+    "expected": "ஒன்பது",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paththu",
+    "expected": "பத்து",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "vaa",
+    "expected": "வா",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "pO",
+    "expected": "போ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "saappidu",
+    "expected": "சாப்பிடு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kudi",
+    "expected": "குடி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "padi",
+    "expected": "படி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ezhuthu",
+    "expected": "எழுது",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paar",
+    "expected": "பார்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kEL",
+    "expected": "கேள்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "sol",
+    "expected": "சொல்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "enna",
+    "expected": "என்ன",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "eppO",
+    "expected": "எப்போ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "engE",
+    "expected": "எங்கே",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "yaar",
+    "expected": "யார்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ethu",
+    "expected": "எது",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "En",
+    "expected": "ஏன்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "sari",
+    "expected": "சரி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "illai",
+    "expected": "இல்லை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "aamaam",
+    "expected": "ஆமாம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "nallaa",
+    "expected": "நல்லா",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "nalla",
+    "expected": "நல்ல",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "romba",
+    "expected": "ரொம்ப",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "unnai",
+    "expected": "உன்னை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ennai",
+    "expected": "என்னை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "avan",
+    "expected": "அவன்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "avaL",
+    "expected": "அவள்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "avargaL",
+    "expected": "அவர்கள்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "naangaL",
+    "expected": "நாங்கள்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "neenga",
+    "expected": "நீங்க",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "neengaL",
+    "expected": "நீங்கள்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "jannal",
+    "expected": "ஜன்னல்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "visham",
+    "expected": "விஷம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kashtam",
+    "expected": "கஷ்டம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "jaathi",
+    "expected": "ஜாதி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "gnaanam",
+    "expected": "ஞானம்",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaalai",
+    "expected": "காலை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "maalai",
+    "expected": "மாலை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "iravu",
+    "expected": "இரவு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "naaLai",
+    "expected": "நாளை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "amaithi",
+    "expected": "அமைதி",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "anbu",
+    "expected": "அன்பு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "vaazhkkai",
+    "expected": "வாழ்க்கை",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "uNavu",
+    "expected": "உணவு",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "murugan",
+    "expected": "முருகன்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "kumaar",
+    "expected": "குமார்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "selvam",
+    "expected": "செல்வம்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "piriyaa",
+    "expected": "பிரியா",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "raajaa",
+    "expected": "ராஜா",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "sivaa",
+    "expected": "சிவா",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "kavithaa",
+    "expected": "கவிதா",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "aruN",
+    "expected": "அருண்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaarththik",
+    "expected": "கார்த்திக்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "thivyaa",
+    "expected": "திவ்யா",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaNEsh",
+    "expected": "கணேஷ்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "vijay",
+    "expected": "விஜய்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "meenaa",
+    "expected": "மீனா",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "aananth",
+    "expected": "ஆனந்த்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "saravaNan",
+    "expected": "சரவணன்",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "sinthujaa",
+    "expected": "சிந்துஜா",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "yaazhppaaNam",
+    "expected": "யாழ்ப்பாணம்",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "mattakkaLappu",
+    "expected": "மட்டக்களப்பு",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "thirukONamalai",
+    "expected": "திருகோணமலை",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "kozhumbu",
+    "expected": "கொழும்பு",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaNdi",
+    "expected": "கண்டி",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "vavuniyaa",
+    "expected": "வவுனியா",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "mannaar",
+    "expected": "மன்னார்",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "mullaiththeevu",
+    "expected": "முல்லைத்தீவு",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "chennai",
+    "expected": "சென்னை",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "mathurai",
+    "expected": "மதுரை",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "thanjaavoor",
+    "expected": "தஞ்சாவூர்",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "kOvai",
+    "expected": "கோவை",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "naagappattinam",
+    "expected": "நாகப்பட்டினம்",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "puththaLam",
+    "expected": "புத்தளம்",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "ampaaRai",
+    "expected": "அம்பாறை",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "vaNakkam, eppadi irukkeenga?",
+    "expected": "வணக்கம், எப்படி இருக்கீங்க?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "naan nallaa irukkEn.",
+    "expected": "நான் நல்லா இருக்கேன்.",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "romba nandri!",
+    "expected": "ரொம்ப நன்றி!",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "unga peyar enna?",
+    "expected": "உங்க பெயர் என்ன?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "en peyar kumaar.",
+    "expected": "என் பெயர் குமார்.",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "naaLai paarkkalaam",
+    "expected": "நாளை பார்க்கலாம்",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "saappittiyaa?",
+    "expected": "சாப்பிட்டியா?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "vaanga",
+    "expected": "வாங்க",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "pOyittu vaarEn",
+    "expected": "போயிட்டு வாரேன்",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "indru mazhai peyyum",
+    "expected": "இன்று மழை பெய்யும்",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "enakku thamizh theriyum",
+    "expected": "எனக்கு தமிழ் தெரியும்",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaalai vaNakkam",
+    "expected": "காலை வணக்கம்",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "iniya pongal vaazhththukkaL",
+    "expected": "இனிய பொங்கல் வாழ்த்துக்கள்",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "neengaL engE pOkiReerkaL?",
+    "expected": "நீங்கள் எங்கே போகிறீர்கள்?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "sari, paarppOm.",
+    "expected": "சரி, பார்ப்போம்.",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "naan 25 vayathu",
+    "expected": "நான் 25 வயது",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "vilai 1,500",
+    "expected": "விலை 1,500",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "(amma)",
+    "expected": "(அம்ம)",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "paal/thayir",
+    "expected": "பால்/தயிர்",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "thayir-saatham",
+    "expected": "தயிர்-சாதம்",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "\"sari\"",
+    "expected": "\"சரி\"",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "naan\nnee",
+    "expected": "நான்\nநீ",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "sari!!!",
+    "expected": "சரி!!!",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "enna?",
+    "expected": "என்ன?",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "10.30 maNi",
+    "expected": "10.30 மணி",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "#thamizh",
+    "expected": "#தமிழ்",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "sari 👍",
+    "expected": "சரி 👍",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "naan `Facebook` paarkkiREn",
+    "expected": "நான் Facebook பார்க்கிறேன்",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`OK` sari",
+    "expected": "OK சரி",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`LankaDev` nalla",
+    "expected": "LankaDev நல்ல",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`www.example.com` paarungaL",
+    "expected": "www.example.com பாருங்கள்",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "enakku `email` anuppu",
+    "expected": "எனக்கு email அனுப்பு",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "``",
+    "expected": "`",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`unclosed text",
+    "expected": "unclosed text",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "",
+    "expected": "",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "   ",
+    "expected": "   ",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "123",
+    "expected": "123",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "kk",
+    "expected": "க்க்",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "நான் naan",
+    "expected": "நான் நான்",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "anna",
+    "expected": "அன்ன",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "x",
+    "expected": "x",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "f",
+    "expected": "ஃப்",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "\t",
+    "expected": "\t",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "vanakkam",
+    "expected": "வணக்கம்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "thanneer",
+    "expected": "தண்ணீர்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "inge",
+    "expected": "இங்கே",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "tamil",
+    "expected": "தமிழ்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "amma",
+    "expected": "அம்மா",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "appa",
+    "expected": "அப்பா",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "puthagam",
+    "expected": "புத்தகம்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "naanku",
+    "expected": "நான்கு",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "eppadi",
+    "expected": "எப்படி",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "veedu",
+    "expected": "வீடு",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "paal",
+    "expected": "பால்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "kadal",
+    "expected": "கடல்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "pazham",
+    "expected": "பழம்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "naan",
+    "expected": "நான்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "nanri",
+    "expected": "நன்றி",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "ilankai",
+    "expected": "இலங்கை",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "thamizh",
+    "expected": "தமிழ்",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "chennai",
+    "expected": "சென்னை",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  }
+]
