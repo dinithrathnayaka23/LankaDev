@@ -1,0 +1,1910 @@
+[
+  {
+    "input": "a",
+    "expected": "අ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "aa",
+    "expected": "ආ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "A",
+    "expected": "ඇ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ae",
+    "expected": "ඇ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "AA",
+    "expected": "ඈ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "aee",
+    "expected": "ඈ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "i",
+    "expected": "ඉ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ii",
+    "expected": "ඊ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "u",
+    "expected": "උ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "uu",
+    "expected": "ඌ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "e",
+    "expected": "එ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ee",
+    "expected": "ඒ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ai",
+    "expected": "ඓ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "o",
+    "expected": "ඔ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "oo",
+    "expected": "ඕ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "au",
+    "expected": "ඖ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ru",
+    "expected": "ඍ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ruu",
+    "expected": "ඎ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ka",
+    "expected": "ක",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kha",
+    "expected": "ඛ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ka",
+    "expected": "ඛ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ga",
+    "expected": "ග",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "gha",
+    "expected": "ඝ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ga",
+    "expected": "ඝ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "cha",
+    "expected": "ච",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ca",
+    "expected": "ච",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "chha",
+    "expected": "ඡ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ca",
+    "expected": "ඡ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ja",
+    "expected": "ජ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "jha",
+    "expected": "ඣ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ja",
+    "expected": "ඣ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ta",
+    "expected": "ට",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ta",
+    "expected": "ඨ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Da",
+    "expected": "ඩ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Dha",
+    "expected": "ඪ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "tha",
+    "expected": "ත",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Tha",
+    "expected": "ථ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "da",
+    "expected": "ද",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "dha",
+    "expected": "ධ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "na",
+    "expected": "න",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Na",
+    "expected": "ණ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "pa",
+    "expected": "ප",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "pha",
+    "expected": "ඵ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Pa",
+    "expected": "ඵ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "fa",
+    "expected": "ෆ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ba",
+    "expected": "බ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "bha",
+    "expected": "භ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ba",
+    "expected": "භ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ma",
+    "expected": "ම",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ya",
+    "expected": "ය",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ra",
+    "expected": "ර",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "la",
+    "expected": "ල",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "La",
+    "expected": "ළ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "wa",
+    "expected": "ව",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "va",
+    "expected": "ව",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "sa",
+    "expected": "ස",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "sha",
+    "expected": "ශ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Sha",
+    "expected": "ෂ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "Sa",
+    "expected": "ෂ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "ha",
+    "expected": "හ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "gNa",
+    "expected": "ඥ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zna",
+    "expected": "ඤ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zNa",
+    "expected": "ඞ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zga",
+    "expected": "ඟ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zja",
+    "expected": "ඦ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zDa",
+    "expected": "ඬ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zda",
+    "expected": "ඳ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "zba",
+    "expected": "ඹ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "k",
+    "expected": "ක්",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaM",
+    "expected": "කං",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaH",
+    "expected": "කඃ",
+    "category": "letters",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaa",
+    "expected": "කා",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kA",
+    "expected": "කැ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kae",
+    "expected": "කැ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kAA",
+    "expected": "කෑ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaee",
+    "expected": "කෑ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ki",
+    "expected": "කි",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kii",
+    "expected": "කී",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ku",
+    "expected": "කු",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kuu",
+    "expected": "කූ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kRu",
+    "expected": "කෘ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kRuu",
+    "expected": "කෲ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ke",
+    "expected": "කෙ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kee",
+    "expected": "කේ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kai",
+    "expected": "කෛ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "ko",
+    "expected": "කො",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "koo",
+    "expected": "කෝ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "kau",
+    "expected": "කෞ",
+    "category": "vowel-signs",
+    "reviewedBy": null
+  },
+  {
+    "input": "vidyaalaya",
+    "expected": "විද්\u200dයාලය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "vishwavidyaalaya",
+    "expected": "විශ්වවිද්\u200dයාලය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "prashnaya",
+    "expected": "ප්\u200dරශ්නය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "shrii",
+    "expected": "ශ්\u200dරී",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "kanyaa",
+    "expected": "කන්\u200dයා",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "sathyaya",
+    "expected": "සත්\u200dයය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "vyaapaaraya",
+    "expected": "ව්\u200dයාපාරය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "grahaNaya",
+    "expected": "ග්\u200dරහණය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "kriiDaa",
+    "expected": "ක්\u200dරීඩා",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "prakaashaya",
+    "expected": "ප්\u200dරකාශය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "shiShyayaa",
+    "expected": "ශිෂ්\u200dයයා",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "raathriya",
+    "expected": "රාත්\u200dරිය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "braahmaNa",
+    "expected": "බ්\u200dරාහ්මණ",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "thrividha",
+    "expected": "ත්\u200dරිවිධ",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "dravya",
+    "expected": "ද්\u200dරව්\u200dය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "pradeeshaya",
+    "expected": "ප්\u200dරදේශය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "adhyaapanaya",
+    "expected": "අධ්\u200dයාපනය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "aaroogya",
+    "expected": "ආරෝග්\u200dය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "waidya",
+    "expected": "වෛද්\u200dය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "ingriisi",
+    "expected": "ඉංග්\u200dරීසි",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "dharmaya",
+    "expected": "ධර්මය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "maarga",
+    "expected": "මාර්ග",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "sThaanaya",
+    "expected": "ස්ථානය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "kRuShikarmaya",
+    "expected": "කෘෂිකර්මය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaaryaalaya",
+    "expected": "කාර්යාලය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "aaryaya",
+    "expected": "ආර්යය",
+    "category": "conjuncts",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama",
+    "expected": "මම",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "oya",
+    "expected": "ඔය",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "oyaa",
+    "expected": "ඔයා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "api",
+    "expected": "අපි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "eyaa",
+    "expected": "එයා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "mata",
+    "expected": "මට",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "oyaata",
+    "expected": "ඔයාට",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kohomada",
+    "expected": "කොහොමද",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "koheda",
+    "expected": "කොහෙද",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kawuda",
+    "expected": "කවුද",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "mokakda",
+    "expected": "මොකක්ද",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "Ayi",
+    "expected": "ඇයි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ow",
+    "expected": "ඔව්",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "naehae",
+    "expected": "නැහැ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "epaa",
+    "expected": "එපා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "hari",
+    "expected": "හරි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "gedara",
+    "expected": "ගෙදර",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "pansala",
+    "expected": "පන්සල",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paasala",
+    "expected": "පාසල",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "bath",
+    "expected": "බත්",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kiri",
+    "expected": "කිරි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paan",
+    "expected": "පාන්",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "wathura",
+    "expected": "වතුර",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kAAma",
+    "expected": "කෑම",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaeema",
+    "expected": "කෑම",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "eka",
+    "expected": "එක",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "deka",
+    "expected": "දෙක",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thuna",
+    "expected": "තුන",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "hathara",
+    "expected": "හතර",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "paha",
+    "expected": "පහ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "haya",
+    "expected": "හය",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "hatha",
+    "expected": "හත",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ata",
+    "expected": "අට",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "namaya",
+    "expected": "නමය",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "dahaya",
+    "expected": "දහය",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "gaha",
+    "expected": "ගහ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "mal",
+    "expected": "මල්",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ballaa",
+    "expected": "බල්ලා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "puusaa",
+    "expected": "පූසා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "muhuda",
+    "expected": "මුහුද",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ira",
+    "expected": "ඉර",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "hazda",
+    "expected": "හඳ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "tharu",
+    "expected": "තරු",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ada",
+    "expected": "අද",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "heta",
+    "expected": "හෙට",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "iiyee",
+    "expected": "ඊයේ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "udee",
+    "expected": "උදේ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "raee",
+    "expected": "රෑ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "loku",
+    "expected": "ලොකු",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "poDi",
+    "expected": "පොඩි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "lassana",
+    "expected": "ලස්සන",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "aluth",
+    "expected": "අලුත්",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "parana",
+    "expected": "පරන",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ammaa",
+    "expected": "අම්මා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "thaaththaa",
+    "expected": "තාත්තා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "akkaa",
+    "expected": "අක්කා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "ayiyaa",
+    "expected": "අයියා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "malli",
+    "expected": "මල්ලි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "nangi",
+    "expected": "නංගි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "yaaLuwaa",
+    "expected": "යාළුවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "guruwarayaa",
+    "expected": "ගුරුවරයා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "potha",
+    "expected": "පොත",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "pothak",
+    "expected": "පොතක්",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "yanawaa",
+    "expected": "යනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "enawaa",
+    "expected": "එනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "karanawaa",
+    "expected": "කරනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kanawaa",
+    "expected": "කනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "bonawaa",
+    "expected": "බොනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "liyanawaa",
+    "expected": "ලියනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kiyawanawaa",
+    "expected": "කියවනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "duwanawaa",
+    "expected": "දුවනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "natanawaa",
+    "expected": "නටනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "balanawaa",
+    "expected": "බලනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "sthuuthiyi",
+    "expected": "ස්තූතියි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "aayuboowan",
+    "expected": "ආයුබෝවන්",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "siMhala",
+    "expected": "සිංහල",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "sinhala",
+    "expected": "සිංහල",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "demaLa",
+    "expected": "දෙමළ",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "laMkaawa",
+    "expected": "ලංකාව",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "lankaawa",
+    "expected": "ලංකාව",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "sangiithaya",
+    "expected": "සංගීතය",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "saMgiithaya",
+    "expected": "සංගීතය",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "bAnkuwa",
+    "expected": "බැංකුව",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "karuNaakara",
+    "expected": "කරුණාකර",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "samaawenna",
+    "expected": "සමාවෙන්න",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "Lamayaa",
+    "expected": "ළමයා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "wahinawaa",
+    "expected": "වහිනවා",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "guru",
+    "expected": "ගුරු",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "agni",
+    "expected": "අග්නි",
+    "category": "common-words",
+    "reviewedBy": null
+  },
+  {
+    "input": "kamal",
+    "expected": "කමල්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "nimal",
+    "expected": "නිමල්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "sunil",
+    "expected": "සුනිල්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "saman",
+    "expected": "සමන්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "dilini",
+    "expected": "දිලිනි",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "kumaari",
+    "expected": "කුමාරි",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "anura",
+    "expected": "අනුර",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "chaamari",
+    "expected": "චාමරි",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "ruwan",
+    "expected": "රුවන්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "nadiikaa",
+    "expected": "නදීකා",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "kasun",
+    "expected": "කසුන්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "pradiip",
+    "expected": "ප්\u200dරදීප්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "raMjith",
+    "expected": "රංජිත්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "mahinda",
+    "expected": "මහින්ද",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "lahiru",
+    "expected": "ලහිරු",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "sanath",
+    "expected": "සනත්",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "iShaaraa",
+    "expected": "ඉෂාරා",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "gaamiNii",
+    "expected": "ගාමිණී",
+    "category": "names",
+    "reviewedBy": null
+  },
+  {
+    "input": "koLazba",
+    "expected": "කොළඹ",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "mahanuwara",
+    "expected": "මහනුවර",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "gaalla",
+    "expected": "ගාල්ල",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "maathara",
+    "expected": "මාතර",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "kuruNaeegala",
+    "expected": "කුරුණෑගල",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "anuraadhapura",
+    "expected": "අනුරාධපුර",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "poLonnaruwa",
+    "expected": "පොළොන්නරුව",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "yaapanaya",
+    "expected": "යාපනය",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "thrikuNaamalaya",
+    "expected": "ත්\u200dරිකුණාමලය",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "badulla",
+    "expected": "බදුල්ල",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "rathnapura",
+    "expected": "රත්නපුර",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "nuwara eLiya",
+    "expected": "නුවර එළිය",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "hambanthota",
+    "expected": "හම්බන්තොට",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "miigamuwa",
+    "expected": "මීගමුව",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "dehiwala",
+    "expected": "දෙහිවල",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "moratuwa",
+    "expected": "මොරටුව",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaeegalla",
+    "expected": "කෑගල්ල",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "maDakalapuwa",
+    "expected": "මඩකලපුව",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "ampaara",
+    "expected": "අම්පාර",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "puththalama",
+    "expected": "පුත්තලම",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaLuthara",
+    "expected": "කළුතර",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "maathalee",
+    "expected": "මාතලේ",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "wawuniyaawa",
+    "expected": "වවුනියාව",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "siigiriya",
+    "expected": "සීගිරිය",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "Alla",
+    "expected": "ඇල්ල",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "shrii laMkaawa",
+    "expected": "ශ්\u200dරී ලංකාව",
+    "category": "places",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama gedara yanawaa",
+    "expected": "මම ගෙදර යනවා",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "oyaata kohomada?",
+    "expected": "ඔයාට කොහොමද?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "suba aluth awuruddak!",
+    "expected": "සුබ අලුත් අවුරුද්දක්!",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "mata baDaginiyi",
+    "expected": "මට බඩගිනියි",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "api yamu",
+    "expected": "අපි යමු",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "hari, hozdayi.",
+    "expected": "හරි, හොඳයි.",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "eka hari lassanayi",
+    "expected": "එක හරි ලස්සනයි",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "magee nama kamal.",
+    "expected": "මගේ නම කමල්.",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "oyaagee nama mokakda?",
+    "expected": "ඔයාගේ නම මොකක්ද?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "bohoma sthuuthiyi!",
+    "expected": "බොහොම ස්තූතියි!",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "aayuboowan! kohomada?",
+    "expected": "ආයුබෝවන්! කොහොමද?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "suba udaeesanak",
+    "expected": "සුබ උදෑසනක්",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "suba raathriyak",
+    "expected": "සුබ රාත්\u200dරියක්",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "karuNaakara ikmanin enna",
+    "expected": "කරුණාකර ඉක්මනින් එන්න",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama siMhala igena gannawaa",
+    "expected": "මම සිංහල ඉගෙන ගන්නවා",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "ada wahinawaa",
+    "expected": "අද වහිනවා",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "heta hamuwemu",
+    "expected": "හෙට හමුවෙමු",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "oyaa koheda yannee?",
+    "expected": "ඔයා කොහෙද යන්නේ?",
+    "category": "phrases",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama 25 yi",
+    "expected": "මම 25 යි",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "rupiyal 1,500",
+    "expected": "රුපියල් 1,500",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "(mama)",
+    "expected": "(මම)",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "eka/deka",
+    "expected": "එක/දෙක",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "kiri-bath",
+    "expected": "කිරි-බත්",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "\"hari\"",
+    "expected": "\"හරි\"",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama\napi",
+    "expected": "මම\nඅපි",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "hari!!!",
+    "expected": "හරි!!!",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "oyaa?",
+    "expected": "ඔයා?",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "10.30 ta",
+    "expected": "10.30 ට",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "#lankaawa",
+    "expected": "#ලංකාව",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "hari 👍",
+    "expected": "හරි 👍",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama: hari; oyaa: naehae",
+    "expected": "මම: හරි; ඔයා: නැහැ",
+    "category": "punctuation",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama `Facebook` balanawaa",
+    "expected": "මම Facebook බලනවා",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`OK` hari",
+    "expected": "OK හරි",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`LankaDev` eka",
+    "expected": "LankaDev එක",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`www.example.com` balanna",
+    "expected": "www.example.com බලන්න",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "mata `email` ekak ewanna",
+    "expected": "මට email එකක් එවන්න",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`iPhone` eka hari",
+    "expected": "iPhone එක හරි",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama `Java` igena gannawaa",
+    "expected": "මම Java ඉගෙන ගන්නවා",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "``",
+    "expected": "`",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`` hari",
+    "expected": "` හරි",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "`unclosed text",
+    "expected": "unclosed text",
+    "category": "mixed-english",
+    "reviewedBy": null
+  },
+  {
+    "input": "",
+    "expected": "",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "   ",
+    "expected": "   ",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "123",
+    "expected": "123",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "kk",
+    "expected": "ක්ක්",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "මම api",
+    "expected": "මම අපි",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "karra",
+    "expected": "කර්ර",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "ayyaa",
+    "expected": "අය්යා",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "q",
+    "expected": "q",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "x1",
+    "expected": "x1",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "kia",
+    "expected": "කිඅ",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "ka ka",
+    "expected": "ක ක",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "\t",
+    "expected": "\t",
+    "category": "edge-cases",
+    "reviewedBy": null
+  },
+  {
+    "input": "aiyaa",
+    "expected": "අයියා",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "handa",
+    "expected": "හඳ",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "hondai",
+    "expected": "හොඳයි",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "podi",
+    "expected": "පොඩි",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "kaema",
+    "expected": "කෑම",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "colombo",
+    "expected": "කොළඹ",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "sri lanka",
+    "expected": "ශ්\u200dරී ලංකා",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "vidyalaya",
+    "expected": "විද්\u200dයාලය",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "lankawa",
+    "expected": "ලංකාව",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "ayubowan",
+    "expected": "ආයුබෝවන්",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "mama",
+    "expected": "මම",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "gedara",
+    "expected": "ගෙදර",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "kiri",
+    "expected": "කිරි",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "bath",
+    "expected": "බත්",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "eka",
+    "expected": "එක",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "pansala",
+    "expected": "පන්සල",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "kohomada",
+    "expected": "කොහොමද",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  },
+  {
+    "input": "oya",
+    "expected": "ඔය",
+    "category": "natural-spelling",
+    "reviewedBy": null
+  }
+]
