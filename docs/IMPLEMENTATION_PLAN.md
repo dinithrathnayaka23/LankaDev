@@ -640,22 +640,38 @@ Subpath exports so users only ship the language they need: `@lankadev/transliter
 
 ### Tasks
 
-- [ ] Write `docs/transliteration/singlish-v1.md` and `tanglish-v1.md` **first**: full mapping table, ambiguity decisions (e.g. `th` → ත vs ථ, `d` → ද vs ඩ, Tamil `n` → ந/ன/ண rules), escape rules.
-- [ ] `src/schemes/*.json` + `src/schemes/PROVENANCE.md` (self-authored, MIT).
-- [ ] `src/trie.ts`, `src/tokenize.ts`, `src/compose.ts`, `src/transliterate.ts`, `src/incremental.ts`.
-- [ ] Golden fixtures: `fixtures/language-corpus/transliteration/{singlish,tanglish}.json` — ≥ 150 entries each: common words, names, places, phrases, punctuation, mixed English, edge cases. Shape `{ input, expected, category, reviewedBy }`.
-- [ ] `scripts/translit-report.ts` → prints exact-match rate per category (feeds the "quality measurement" table; do not publish a headline % until reviewed).
-- [ ] Micro-benchmark (`vitest bench`): 1 000-char input, target p95 < 1 ms on Node.
+- [x] Write `docs/transliteration/singlish-v1.md` and `tanglish-v1.md` **first**: full mapping table, ambiguity decisions (e.g. `th` → ත vs ථ, `d` → ද vs ඩ, Tamil `n` → ந/ன/ண rules), escape rules.
+- [x] `src/schemes/*.json` + `src/schemes/PROVENANCE.md` (self-authored, MIT).
+- [x] `src/trie.ts`, `src/tokenize.ts`, `src/compose.ts`, `src/transliterate.ts`, `src/incremental.ts`.
+- [x] Golden fixtures: `fixtures/language-corpus/transliteration/{singlish,tanglish}.json` — ≥ 150 entries each: common words, names, places, phrases, punctuation, mixed English, edge cases. Shape `{ input, expected, category, reviewedBy }`.
+- [x] `scripts/translit-report.ts` → prints exact-match rate per category (feeds the "quality measurement" table; do not publish a headline % until reviewed).
+- [x] Micro-benchmark (`vitest bench`): 1 000-char input, target p95 < 1 ms on Node.
 
 ### Tests
 
-- [ ] Golden fixtures (exact match).
-- [ ] Property tests (`fast-check`): output contains no Latin letters for pure-scheme input; non-scheme chars preserved; `feed` over chars equals `transliterate` of whole string; `backspace(feed(s, x))` equals `s`.
-- [ ] Escape delimiter keeps Latin text.
+- [x] Golden fixtures (exact match).
+- [x] Property tests (`fast-check`): output contains no Latin letters for pure-scheme input; non-scheme chars preserved; `feed` over chars equals `transliterate` of whole string; `backspace(feed(s, x))` equals `s`.
+- [x] Escape delimiter keeps Latin text.
+
+### As built
+
+| Planned                                               | Actual                                                                                                                                                                                        | Why                                                                                                  |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Scheme sections `vowels`, `vowelSigns`, `passthrough` | Each vowel holds `{ letter, sign }`; extra `virama`, `joiners`; clusters may set `ends: "syllable"` or `noViramaBefore`. No `passthrough` section: anything that is not a key passes through. | One entry per vowel keeps letter and sign in step. Format documented in `src/schemes/PROVENANCE.md`. |
+| `scripts/translit-report.ts`                          | `packages/transliteration/scripts/translit-report.mjs` (`pnpm --filter @lankadev/transliteration report [--verbose]`), runs on `dist`                                                         | No TS loader needed; exits 1 below 90 %.                                                             |
+| `vitest bench` with `bench()`                         | Vitest 5 benchmarks use the test-context `bench`; tinybench has no p95, so the bench asserts **p99 < 1 ms** (stricter). Measured: ~0.06 ms mean, < 0.2 ms p99. Not run in CI.                 | API changed in Vitest 5.                                                                             |
+| Dependency graph: transliteration depends on unicode  | No runtime dependencies.                                                                                                                                                                      | The engine needs no segmentation or normalization; scheme outputs are already NFC (tested).          |
+
+- **Rules decided in the scheme docs:** Sinhala `nk`/`ng`/`nh` give anusvara (`ලංකා`); `y`/`r` after a consonant give yansaya/rakaransaya with ZWJ, except after `ර` or `ය` (`kaaryaalaya` → `කාර්යාලය`); repaya is not automatic; prenasalised letters use a `z` prefix. Tamil `n` is ந at word start and ன elsewhere; clusters cover ண்ட, ன்ற, ங்க, ஞ்ச, ற்ற, ஸ்ரீ.
+- **Golden set:** 318 Singlish and 272 Tanglish entries, all self-authored (`reviewedBy: null`). Exact match: **96.9 %** and **97.1 %**. Every category is at 100 % except `natural-spelling` (common spellings the scheme converts differently, e.g. `kaema`), which the golden test reports but does not require.
+- **Extra API:** `TRANSLITERATION_SCHEMES`; subpath helpers `transliterateSinglish`/`createSinglishTransliterator`/`getSinglishTable`/`SINGLISH_SCHEME` and the Tanglish equivalents. `getSchemeTable` kinds: `vowel`, `vowel-sign`, `consonant`, `consonant-initial`, `cluster`, `special`. Invalid options and unknown schemes throw `RangeError`.
+- **Incremental:** `feed` and `backspace` re-derive from the whole raw text, so they always agree with `transliterate`; `backspace` removes a code point, not a UTF-16 unit.
+- **Tests:** unit, golden, `fast-check` property tests, scheme validation (outputs in the right Unicode block, every key documented). 100 % coverage gate.
 
 ### Exit gate
 
-- Exact-match ≥ 90 % on self-authored golden set **and** native-speaker review requested (issue opened per language). If not met → label package `experimental` in README and continue.
+- [x] Exact-match ≥ 90 % on self-authored golden set (96.9 % / 97.1 %).
+- [ ] Native-speaker review requested (issue opened per language). Until reviewed, the README says the schemes are unreviewed.
 
 ---
 
