@@ -28,6 +28,8 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # Type-aware lint resolves workspace packages through their built `dist` types.
+      - run: pnpm build
       - run: pnpm lint
       - run: pnpm format:check
 
@@ -50,3 +52,29 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm check:packages
+
+  react-compat:
+    name: React ${{ matrix.react }} compatibility
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - react: "18.3"
+            versions: react@18.3.1 react-dom@18.3.1 @types/react@18.3.28 @types/react-dom@18.3.7
+          - react: "19"
+            versions: ""
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Install React ${{ matrix.react }}
+        if: matrix.versions != ''
+        run: pnpm --filter @lankadev/react add -D -E ${{ matrix.versions }}
+      - run: pnpm turbo run build --filter=@lankadev/react^...
+      - run: pnpm --filter @lankadev/react typecheck
+      - run: pnpm --filter @lankadev/react test
