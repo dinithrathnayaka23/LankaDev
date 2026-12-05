@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { useLanka } from "./hooks.js";
 import { LankaProvider } from "./LankaProvider.js";
 import { LanguageSwitcher } from "./LanguageSwitcher.js";
+import { TransliterationInput } from "./transliteration/TransliterationInput.js";
 
 const config = createLankaConfig({
   locales: ["en-LK", "si-LK", "ta-LK"],
@@ -42,5 +43,14 @@ describe("server rendering", () => {
       </LankaProvider>,
     );
     expect(html).toContain('data-locale="ta-LK"');
+  });
+
+  it("renders TransliterationInput with its value, lang and defaults", () => {
+    const html = renderToString(
+      <TransliterationInput scheme="singlish-v1" value="මම" onChange={() => undefined} />,
+    );
+    expect(html).toContain('value="මම"');
+    expect(html).toContain('lang="si"');
+    expect(html).toMatch(/spellcheck="false"/i);
   });
 });

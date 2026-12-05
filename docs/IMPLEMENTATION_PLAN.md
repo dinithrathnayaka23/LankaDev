@@ -732,22 +732,38 @@ Note: the source plan's `script="sinhala" method="singlish"` maps to `scheme="si
 
 ### Tasks
 
-- [ ] `src/transliteration/editor.ts` — **pure** edit model: `(value, selection, rawBuffer, event) → (value, selection, rawBuffer)`. No DOM. This is where 90 % of tests live.
-- [ ] `src/transliteration/useTransliteration.ts` — wires DOM events to the editor model.
-- [ ] `src/transliteration/TransliterationInput.tsx`; sets `lang="si"`/`"ta"` and `autoCorrect="off"`, `autoCapitalize="off"`, `spellCheck={false}` by default (overridable).
-- [ ] Import from `@lankadev/transliteration/sinhala|tamil` lazily per scheme to keep bundle small.
+- [x] `src/transliteration/editor.ts` — **pure** edit model: `(value, selection, rawBuffer, event) → (value, selection, rawBuffer)`. No DOM. This is where 90 % of tests live.
+- [x] `src/transliteration/useTransliteration.ts` — wires DOM events to the editor model.
+- [x] `src/transliteration/TransliterationInput.tsx`; sets `lang="si"`/`"ta"` and `autoCorrect="off"`, `autoCapitalize="off"`, `spellCheck={false}` by default (overridable).
+- [x] Import from `@lankadev/transliteration/sinhala|tamil` lazily per scheme to keep bundle small.
 
 ### Tests
 
-- [ ] Editor model unit tests: type at end, type mid-string, selection replacement, backspace inside buffer, caret jump commits, Escape reverts, paste raw/transliterate.
-- [ ] RTL + user-event: typing `"amma "` yields expected Sinhala + space; caret position correct after each key.
-- [ ] Composition: fire `compositionstart` → input → `compositionend`; value must equal native input unchanged.
-- [ ] `enabled={false}` behaves like a plain input.
+- [x] Editor model unit tests: type at end, type mid-string, selection replacement, backspace inside buffer, caret jump commits, Escape reverts, paste raw/transliterate.
+- [x] RTL + user-event: typing `"amma "` yields expected Sinhala + space; caret position correct after each key.
+- [x] Composition: fire `compositionstart` → input → `compositionend`; value must equal native input unchanged.
+- [x] `enabled={false}` behaves like a plain input.
 - [ ] Playwright (added in M9 example): real Chromium/Firefox/WebKit typing, mobile viewport emulation.
+
+### As built
+
+| Planned                                    | Actual                                                                                                                                                                                                                                              | Why                                                                                |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `inputProps` includes `onBeforeInput`      | Typed text is read from a native `beforeinput` listener the hook attaches to `ref`. `inputProps` has `value`, `lang`, `onChange`, `onKeyDown`, `onPaste`, `onSelect`, `onBlur`, `onCompositionStart`, `onCompositionEnd`.                           | React's `onBeforeInput` has no `inputType` and does not report deletions.          |
+| `TransliterationInput(props): JSX.Element` | `forwardRef` component; the ref points at the field. Props type `TransliterationInputComponentProps`.                                                                                                                                               | Hosts need the element (focus, forms). `forwardRef` works in React 18.3 and 19.    |
+| `ref: React.RefObject<T>`                  | A plain `{ readonly current }` object (nullable).                                                                                                                                                                                                   | A nullable `RefObject` does not fit `<input ref>` in the React 18 typings.         |
+| Lazy import per scheme                     | One `import()` per scheme; the CJS build turns it into a lazy `require()`. `preloadTransliteration(scheme)` loads one early. Until the engine loads, typed letters stay Latin and the word converts on the next key. The hook also returns `ready`. | Code splitting in ESM; CJS hosts such as Jest cannot run `import()` without flags. |
+
+- **Editor model rules:** only ASCII letters build a word. Text without Latin letters (digits, spaces, punctuation, Sinhala/Tamil) is left to the browser, which keeps native undo for it. Backspace inside the word drops its last Latin letter; outside it is native. A word ends when the caret is not at its end or the value no longer shows its output (click, arrow keys, outside change).
+- **Extra options:** `toggleKey` (`"Ctrl+Space"`, `"Alt+T"`, `"Meta+K"`; exact modifiers). A change of the `enabled` prop resets the toggle; a scheme change ends the word.
+- **Props:** with `as="textarea"` the props type takes `<textarea>` attributes (`rows`). Your handlers run first; if one calls `preventDefault()`, the component skips its own. `lang`, `autoCorrect`, `autoCapitalize` and `spellCheck` defaults can be overridden.
+- **Caret:** restored with `setSelectionRange` in a layout effect (a plain effect on the server). Skipped if the parent did not accept the value, and for fields without a text selection (`type="email"`).
+- **Known limits:** Android Gboard sends Latin words as composition, which passes through unconverted. Undo does not step through converted words. Both are documented in the README.
+- **Manual checklist:** [docs/testing/input-manual-checklist.md](testing/input-manual-checklist.md).
 
 ### Exit gate
 
-- No caret jumps in the manual test script (`docs/testing/input-manual-checklist.md`) on Chrome, Firefox, Safari, Android Chrome (Gboard), iOS Safari.
+- [ ] No caret jumps in the manual test script (`docs/testing/input-manual-checklist.md`) on Chrome, Firefox, Safari, Android Chrome (Gboard), iOS Safari.
 
 ---
 
