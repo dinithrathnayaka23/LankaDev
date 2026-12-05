@@ -14,5 +14,10 @@ export default defineConfig([
     target: "es2022",
     platform: "neutral",
     banner: { js: '"use client";' },
+    // The CJS build turns the per-scheme `import()` into a lazy `require()`, so CJS hosts (Jest
+    // without --experimental-vm-modules) can load it. The ESM build keeps `import()` for code splitting.
+    esbuildOptions(options, { format }) {
+      if (format === "cjs") options.supported = { ...options.supported, "dynamic-import": false };
+    },
   },
 ]);
