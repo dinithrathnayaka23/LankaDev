@@ -67,6 +67,7 @@ describe("composer rules (tanglish-v1)", () => {
     expect(ta("sri")).toBe("ஸ்ரீ");
     expect(ta("ksri")).toBe("க்ஸ்ரீ");
     expect(ta("aqthu")).toBe("அஃது");
+    expect(ta("gnG")).toBe("ஞ்க்");
   });
 });
 
