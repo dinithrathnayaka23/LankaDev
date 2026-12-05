@@ -1,6 +1,6 @@
 # @lankadev/react
 
-React provider, hooks and language switcher for English (`en-LK`), Sinhala (`si-LK`) and Tamil
+React provider, hooks, language switcher and transliteration input for English (`en-LK`), Sinhala (`si-LK`) and Tamil
 (`ta-LK`) apps. Works with React 18.3 and 19, server rendering and React Server Components (every
 file is marked `"use client"`).
 
@@ -120,6 +120,95 @@ function Switcher() {
 Unstyled `<label>` + native `<select>`. Props: `label` (default `"Language"`, also the accessible
 name) and `className` (on the wrapping `<div>`). Each `<option>` has a `lang` attribute so screen
 readers read it in the right voice.
+
+## Transliteration input
+
+`<TransliterationInput>` is a controlled `<input>` (or `<textarea>`) that converts Singlish to
+Sinhala or Tanglish to Tamil as you type. It needs no provider.
+
+```tsx
+import { TransliterationInput } from "@lankadev/react";
+
+function Name() {
+  const [name, setName] = useState("");
+  return (
+    <label>
+      Name
+      <TransliterationInput scheme="singlish-v1" value={name} onChange={setName} />
+    </label>
+  );
+}
+```
+
+Typing rules:
+
+- Latin letters convert the word at the caret as you type: `a`, `am`, `amm`, `amma` show
+  `අ`, `අම්`, `අම්ම්`, `අම්ම`. The caret stays after the word, also in the middle of the text.
+- A space, punctuation, digit, Enter, click, arrow key or leaving the field commits the word.
+- **Backspace** inside the word removes its last Latin letter. **Escape** turns the word back into
+  Latin. Outside a word both keys work as usual.
+- Native Sinhala/Tamil keyboards and IME composition pass straight through.
+- Paste inserts text as-is; `pasteMode="transliterate"` converts it (text in backticks stays
+  Latin).
+
+| Prop        | Default    | Meaning                                                               |
+| ----------- | ---------- | --------------------------------------------------------------------- |
+| `scheme`    | (required) | `"singlish-v1"` or `"tanglish-v1"` (see `@lankadev/transliteration`). |
+| `value`     | (required) | The text.                                                             |
+| `onChange`  | (required) | Called with the new text (a string, not an event).                    |
+| `enabled`   | `true`     | `false` makes it a plain input.                                       |
+| `pasteMode` | `"raw"`    | `"transliterate"` converts pasted Latin text.                         |
+| `toggleKey` | none       | Hotkey that turns conversion on and off, e.g. `"Ctrl+Space"`.         |
+| `as`        | `"input"`  | `"textarea"` for multi-line text.                                     |
+
+All other `<input>` props are passed through. `lang` is set from the scheme (`si` or `ta`), and
+`autoCorrect`, `autoCapitalize` and `spellCheck` are off; your props override them. The ref
+points at the field.
+
+### Loading
+
+Each scheme's engine is loaded with a dynamic `import()` on first use, so your bundle only gets
+the languages you use. Until it arrives, typed letters stay Latin
+and the word converts on the next key. To avoid that, load it early:
+
+```ts
+import { preloadTransliteration } from "@lankadev/react";
+void preloadTransliteration("singlish-v1");
+```
+
+### `useTransliteration(options)`
+
+The hook behind the component, for your own markup. Takes `scheme`, `value`, `onChange`,
+`enabled`, `pasteMode` and `toggleKey`, and returns:
+
+| Field        | Meaning                                                            |
+| ------------ | ------------------------------------------------------------------ |
+| `ref`        | Attach to the `<input>` or `<textarea>` (typed keys arrive on it). |
+| `inputProps` | Spread on the field: `value`, `lang` and the event handlers.       |
+| `pendingRaw` | Latin text of the word being typed, for a hint (`""` when none).   |
+| `enabled`    | Whether conversion is on; change it with `setEnabled`.             |
+| `ready`      | Whether the scheme's engine has loaded.                            |
+
+```tsx
+const { ref, inputProps, pendingRaw } = useTransliteration<HTMLTextAreaElement>({
+  scheme: "tanglish-v1",
+  value,
+  onChange: setValue,
+});
+return (
+  <>
+    <textarea ref={ref} {...inputProps} />
+    <small aria-live="polite">{pendingRaw}</small>
+  </>
+);
+```
+
+### Known limits
+
+- Android keyboards such as Gboard usually send Latin words as IME composition, which passes through
+  unconverted. Use `pasteMode="transliterate"` or a native Sinhala/Tamil keyboard there.
+- Undo (Ctrl/Cmd+Z) does not step back through converted words: the browser cannot see edits made
+  by the component.
 
 ## License
 
