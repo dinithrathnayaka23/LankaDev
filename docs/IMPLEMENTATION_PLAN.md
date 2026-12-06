@@ -774,22 +774,32 @@ Note: the source plan's `script="sinhala" method="singlish"` maps to `scheme="si
 
 ### Tasks
 
-- [ ] `examples/react-vite` (Vite + React + TS) using `i18next` + `react-i18next`:
+- [x] `examples/react-vite` (Vite + React + TS) using `i18next` + `react-i18next`:
   - `locales/{en-LK,si-LK,ta-LK}/common.json` with sample strings.
   - `LankaProvider` in **controlled mode** bound to `i18n.language` (`onLocaleChange={(l) => i18n.changeLanguage(l)}`).
   - Pages: home (translated UI), formatting demo, unicode demo, transliteration input demo.
-- [ ] Optional helper in `@lankadev/core`: `i18nextFallbackLng(config)` → returns `{ "si-LK": ["en-LK"], "ta-LK": ["en-LK"], default: [fallback] }`. Only add if it removes real boilerplate.
-- [ ] `docs/guides/i18next.md` — 5-minute quick start with copy-paste code.
-- [ ] Workspace link: example consumes packages via `workspace:*`.
+- [x] Optional helper in `@lankadev/core`: `i18nextFallbackLng(config)` → returns `{ "si-LK": ["en-LK"], "ta-LK": ["en-LK"], default: [fallback] }`. Only add if it removes real boilerplate. **Decided: not added** (see As built).
+- [x] `docs/guides/i18next.md` — 5-minute quick start with copy-paste code.
+- [x] Workspace link: example consumes packages via `workspace:*`.
 
 ### Tests
 
-- [ ] Vitest smoke test in example: renders each locale without errors.
-- [ ] CI job builds the example.
+- [x] Vitest smoke test in example: renders each locale without errors.
+- [x] CI job builds the example.
+
+### As built
+
+- **Example:** `examples/react-vite` (private `@lankadev/example-react-vite`): Vite 8, React 19, i18next 27, react-i18next 18. Messages live in `src/locales/{en-LK,si-LK,ta-LK}/common.json` (the plan's `locales/`, under `src` so they are bundled). Pages switch with a tab bar, not a router, to keep the example small.
+- **Binding:** `LankaI18nProvider` reads `i18n.resolvedLanguage` through `useTranslation` and passes it to `LankaProvider` as `locale`; `onLocaleChange` calls `i18n.changeLanguage`. Changing the language from outside LankaDev also updates it (tested).
+- **i18next setup:** `supportedLngs` and `fallbackLng` come from the LankaDev config, `load: "currentOnly"`, bundled resources with `initAsync: false`. `createI18n()` makes a fresh instance so tests stay independent. Type-checked keys via `CustomTypeOptions`.
+- **No `i18nextFallbackLng` helper:** `fallbackLng: config.fallbackLocale` already gives every locale the right fallback, so a helper would remove no boilerplate.
+- **CI:** no new job. The example is a workspace package, so the existing Node 22/24/26 job builds, typechecks and tests it with `pnpm build`, `pnpm typecheck` and `pnpm test`. Lint covers it, with the React hooks rules.
+- **Bundle check:** the production build puts the Sinhala and Tamil engines in separate chunks (M7 lazy loading works through Vite).
+- **Messages:** the Sinhala and Tamil strings are samples, not reviewed by native speakers.
 
 ### Exit gate
 
-- A new developer can follow `docs/guides/i18next.md` from an empty Vite app to tri-lingual UI in ≤ 10 minutes (time it once).
+- [ ] A new developer can follow `docs/guides/i18next.md` from an empty Vite app to tri-lingual UI in ≤ 10 minutes (time it once).
 
 ---
 

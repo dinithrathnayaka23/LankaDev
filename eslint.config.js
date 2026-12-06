@@ -54,9 +54,13 @@ export default tseslint.config(
     },
   },
 
-  // React rules for React-based packages.
+  // React rules for React-based packages and the examples.
   {
-    files: ["packages/react/**/*.{ts,tsx}", "packages/next/**/*.{ts,tsx}"],
+    files: [
+      "packages/react/**/*.{ts,tsx}",
+      "packages/next/**/*.{ts,tsx}",
+      "examples/**/*.{ts,tsx}",
+    ],
     ...reactHooks.configs.flat["recommended-latest"],
   },
 

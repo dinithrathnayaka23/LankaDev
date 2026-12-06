@@ -1,0 +1,45 @@
+/* Minimal layout only. Use a font with Sinhala and Tamil glyphs, such as Noto Sans Sinhala/Tamil. */
+:root {
+  font-family:
+    system-ui, "Noto Sans Sinhala", "Iskoola Pota", "Noto Sans Tamil", "Latha", sans-serif;
+  line-height: 1.6;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 48rem;
+  padding: 1rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1rem;
+}
+
+nav button[aria-current="page"] {
+  font-weight: bold;
+}
+
+label,
+textarea,
+select {
+  display: block;
+  margin-block: 0.25rem;
+}
+
+textarea {
+  width: 100%;
+  font: inherit;
+}
+
+dl > div {
+  display: flex;
+  gap: 1rem;
+}
+
+dt {
+  min-width: 12rem;
+  font-weight: bold;
+}
