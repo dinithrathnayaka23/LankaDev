@@ -1,0 +1,39 @@
+{
+  "appTitle": "LankaDev නිදර්ශනය",
+  "language": "භාෂාව",
+  "nav": {
+    "home": "මුල් පිටුව",
+    "formatting": "ආකෘතිකරණය",
+    "unicode": "යුනිකෝඩ්",
+    "transliteration": "අක්ෂර පරිවර්තනය"
+  },
+  "home": {
+    "title": "ආයුබෝවන්",
+    "intro": "මෙම යෙදුම පණිවිඩ සඳහා i18next ද, භාෂාව, ආකෘතිකරණය, යුනිකෝඩ් පාඨ සහ ටයිප් කිරීම සඳහා LankaDev ද භාවිත කරයි.",
+    "activeLocale": "සක්‍රිය භාෂාව: {{locale}}"
+  },
+  "formatting": {
+    "title": "ආකෘතිකරණය",
+    "price": "මිල",
+    "number": "අංකය",
+    "date": "අද",
+    "relative": "ඊයේ"
+  },
+  "unicode": {
+    "title": "යුනිකෝඩ්",
+    "input": "පාඨය",
+    "script": "අක්ෂර මාලාව",
+    "codeUnits": "UTF-16 කේත ඒකක",
+    "graphemes": "අක්ෂර (ග්‍රැෆීම)",
+    "truncated": "පළමු අක්ෂර 5",
+    "searchKey": "සෙවුම් යතුර"
+  },
+  "transliteration": {
+    "title": "අක්ෂර පරිවර්තනය",
+    "scheme": "ආදාන ක්‍රමය",
+    "singlish": "Singlish සිට සිංහලට",
+    "tanglish": "Tanglish සිට දෙමළට",
+    "field": "මෙහි ටයිප් කරන්න",
+    "help": "ලතින් අකුරු ටයිප් කරන්න. හිස්තැනක් හෝ විරාම ලකුණක් වචනය අවසන් කරයි. Escape යතුර වත්මන් වචනය නැවත ලතින් අකුරුවලට හරවයි."
+  }
+}

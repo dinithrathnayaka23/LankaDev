@@ -1,0 +1,39 @@
+{
+  "appTitle": "LankaDev demo",
+  "language": "Language",
+  "nav": {
+    "home": "Home",
+    "formatting": "Formatting",
+    "unicode": "Unicode",
+    "transliteration": "Transliteration"
+  },
+  "home": {
+    "title": "Welcome",
+    "intro": "This app uses i18next for messages and LankaDev for the locale, formatting, Unicode text and typing.",
+    "activeLocale": "Active locale: {{locale}}"
+  },
+  "formatting": {
+    "title": "Formatting",
+    "price": "Price",
+    "number": "Number",
+    "date": "Today",
+    "relative": "Yesterday"
+  },
+  "unicode": {
+    "title": "Unicode",
+    "input": "Text",
+    "script": "Script",
+    "codeUnits": "UTF-16 code units",
+    "graphemes": "Characters (graphemes)",
+    "truncated": "First 5 characters",
+    "searchKey": "Search key"
+  },
+  "transliteration": {
+    "title": "Transliteration",
+    "scheme": "Input scheme",
+    "singlish": "Singlish to Sinhala",
+    "tanglish": "Tanglish to Tamil",
+    "field": "Type here",
+    "help": "Type Latin letters. A space or punctuation finishes the word. Escape turns the current word back into Latin."
+  }
+}
