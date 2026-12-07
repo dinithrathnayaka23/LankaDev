@@ -29,3 +29,8 @@ The nearest regional competitor (`bhasha-js`) ships its own translation engine; 
 - Smaller API surface and lower maintenance.
 - Users must install an i18n library themselves; quick start must make this a single copy-paste step.
 - If a real adapter becomes necessary (e.g. shared fallback config), it ships as a subpath (`@lankadev/core/i18next`) with the i18n library as an optional peer dependency.
+
+## Update (M9, 2026-12-07)
+
+- **`createLankaMiddleware` is not built.** next-intl's middleware (`proxy.ts` in Next.js 16) already handles locale prefixes, redirects, the locale cookie and `Accept-Language` detection. The example composes it with the LankaDev config: `defineRouting` reads `locales` and `defaultLocale` from `createLankaConfig`, and `localeCookie.name` is set to `LANKA_LOCALE_COOKIE`, so next-intl and `LankaNextProvider` share one cookie.
+- `@lankadev/next` ships `getLocaleFromRequest` (for places without a locale in the URL, such as route handlers), the pure path helpers `localizePathname` and `getPathnameLocale`, and `LankaNextProvider`.

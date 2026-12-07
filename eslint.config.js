@@ -13,6 +13,8 @@ export default tseslint.config(
       "**/.turbo/**",
       "**/node_modules/**",
       "**/.next/**",
+      "**/test-results/**",
+      "**/playwright-report/**",
       "pnpm-lock.yaml",
     ],
   },

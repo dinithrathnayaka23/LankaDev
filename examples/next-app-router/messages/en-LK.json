@@ -1,0 +1,45 @@
+{
+  "Layout": {
+    "appTitle": "LankaDev demo",
+    "language": "Language",
+    "nav": {
+      "home": "Home",
+      "formatting": "Formatting",
+      "unicode": "Unicode",
+      "input": "Transliteration"
+    }
+  },
+  "Home": {
+    "title": "Welcome",
+    "intro": "This app uses next-intl for messages and LankaDev for the locale, formatting, Unicode text and typing.",
+    "activeLocale": "Active locale: {locale}"
+  },
+  "Formatting": {
+    "title": "Formatting",
+    "server": "This page is rendered on the server.",
+    "price": "Price",
+    "number": "Number",
+    "date": "Independence Day 2026",
+    "relative": "Yesterday"
+  },
+  "Unicode": {
+    "title": "Unicode",
+    "server": "This page is rendered on the server.",
+    "input": "Text",
+    "analyse": "Analyse",
+    "script": "Script",
+    "codeUnits": "UTF-16 code units",
+    "graphemes": "Characters (graphemes)",
+    "truncated": "First 5 characters",
+    "searchKey": "Search key",
+    "normalized": "Sinhala normalised"
+  },
+  "Input": {
+    "title": "Transliteration",
+    "scheme": "Input scheme",
+    "singlish": "Singlish to Sinhala",
+    "tanglish": "Tanglish to Tamil",
+    "field": "Type here",
+    "help": "Type Latin letters. A space or punctuation finishes the word. Escape turns the current word back into Latin."
+  }
+}

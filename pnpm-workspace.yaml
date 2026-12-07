@@ -4,3 +4,6 @@ packages:
   - "apps/*"
 allowBuilds:
   esbuild: true
+  # next-intl dependencies; both ship prebuilt binaries, so their install scripts are not needed.
+  "@parcel/watcher": false
+  "@swc/core": false

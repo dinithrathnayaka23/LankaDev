@@ -11,6 +11,7 @@ export default defineConfig([
     clean: false, // dist is wiped by the "build" script; parallel configs must not race on it
     target: "es2022",
     platform: "neutral",
+    tsconfig: "tsconfig.lib.json",
   },
   {
     // Client entries: keep the "use client" directive at the top of every output file
@@ -24,6 +25,7 @@ export default defineConfig([
     clean: false, // dist is wiped by the "build" script; parallel configs must not race on it
     target: "es2022",
     platform: "neutral",
+    tsconfig: "tsconfig.lib.json",
     banner: { js: '"use client";' },
   },
 ]);

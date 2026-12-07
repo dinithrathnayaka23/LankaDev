@@ -18,9 +18,10 @@ LankaDev does **not** replace your i18n library. It works alongside [i18next](ht
 
 ## Examples
 
-| Example                                    | Shows                                                                     |
-| ------------------------------------------ | ------------------------------------------------------------------------- |
-| [examples/react-vite](examples/react-vite) | Vite + React + i18next: tri-lingual UI, formatting, Unicode, typing input |
+| Example                                              | Shows                                                                                          |
+| ---------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| [examples/react-vite](examples/react-vite)           | Vite + React + i18next: tri-lingual UI, formatting, Unicode, typing input                      |
+| [examples/next-app-router](examples/next-app-router) | Next.js App Router + next-intl: localized routes, server-rendered formatting, Playwright tests |
 
 ## Principles
 
@@ -32,6 +33,7 @@ LankaDev does **not** replace your i18n library. It works alongside [i18next](ht
 ## Documentation
 
 - [Quick start with i18next](docs/guides/i18next.md)
+- [Next.js App Router with next-intl](docs/guides/nextjs-app-router.md)
 - [Implementation plan](docs/IMPLEMENTATION_PLAN.md)
 - [MVP scope and non-goals](docs/SCOPE.md)
 - [Architecture decision records](docs/adr/)

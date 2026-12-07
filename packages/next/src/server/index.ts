@@ -1,11 +1,21 @@
 /**
- * `@lankadev/next/server` — server-safe helpers for Server Components, route handlers
- * and middleware. Must never import client code (ADR-0006).
+ * `@lankadev/next/server` — server-safe helpers for Server Components, route handlers and
+ * middleware / proxy. Never imports client code or React (ADR-0006).
  *
- * Scaffold only (M1). The public API is implemented in M9.
+ * Routing is left to next-intl (ADR-0002): compose its middleware with your LankaDev config.
  *
  * @packageDocumentation
  */
 
-/** Import specifier of this entry point. Placeholder export until M9. */
-export const ENTRY_POINT = "@lankadev/next/server";
+export {
+  getLocaleFromRequest,
+  type GetLocaleFromRequestOptions,
+  type LocaleRequest,
+} from "./getLocaleFromRequest.js";
+export { LANKA_LOCALE_COOKIE } from "../shared/cookie.js";
+export {
+  getPathnameLocale,
+  localizePathname,
+  type LocalePathOptions,
+  type LocalePrefixMode,
+} from "../shared/paths.js";
