@@ -1,0 +1,53 @@
+/* Minimal layout only. The Noto fonts come from next/font in app/[locale]/layout.tsx. */
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+:lang(si) {
+  font-family: var(--font-sinhala), "Iskoola Pota", system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+:lang(ta) {
+  font-family: var(--font-tamil), "Latha", system-ui, sans-serif;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 48rem;
+  padding: 1rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-block: 1rem;
+}
+
+label,
+input,
+textarea,
+select {
+  display: block;
+  margin-block: 0.25rem;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+}
+
+dt {
+  min-width: 12rem;
+  font-weight: bold;
+}
