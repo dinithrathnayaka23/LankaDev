@@ -852,15 +852,26 @@ messages/{en-LK,si-LK,ta-LK}.json
 
 ### Tasks
 
-- [ ] `@lankadev/next` with `server` and `client` subpath exports; `next` + `react` as peers.
-- [ ] Example routes listed above (match source plan §9 demo routes).
-- [ ] Fonts via `next/font/google` (Noto Sans Sinhala, Noto Sans Tamil) — referenced, not bundled.
-- [ ] `docs/guides/nextjs-app-router.md` — server/client boundary rules, persistence options (URL vs cookie vs profile) and trade-offs.
-- [ ] Playwright tests in example: each route loads with **no console errors and no hydration warnings** (fail test on `console.error`); locale switch updates URL + `<html lang>`; transliteration typing on `/demo/input` across Chromium/Firefox/WebKit + mobile viewport.
+- [x] `@lankadev/next` with `server` and `client` subpath exports; `next` + `react` as peers.
+- [x] Example routes listed above (match source plan §9 demo routes).
+- [x] Fonts via `next/font/google` (Noto Sans Sinhala, Noto Sans Tamil) — referenced, not bundled.
+- [x] `docs/guides/nextjs-app-router.md` — server/client boundary rules, persistence options (URL vs cookie vs profile) and trade-offs.
+- [x] Playwright tests in example: each route loads with **no console errors and no hydration warnings** (fail test on `console.error`); locale switch updates URL + `<html lang>`; transliteration typing on `/demo/input` across Chromium/Firefox/WebKit + mobile viewport.
+
+### As built
+
+- **No `createLankaMiddleware`:** next-intl's middleware covers routing, so it was not built (ADR-0002 update). The example composes it with the LankaDev config, and next-intl's `localeCookie.name` is `LANKA_LOCALE_COOKIE`, so both libraries share one cookie.
+- **Server entry:** `getLocaleFromRequest(config, request, { cookieName })` reads the cookie (parsed `cookies` or the raw `Cookie` header), then `Accept-Language`, through `resolveLocale`. Accepts `NextRequest`, `Request` and the `next/headers` values. Extra: the pure helpers `localizePathname` and `getPathnameLocale` (`always` / `as-needed` / `never`, custom prefixes such as `/si`), exported from both entries with `LANKA_LOCALE_COOKIE`. A test checks the server sources never import React, Next.js or client code.
+- **`LankaNextProvider`:** controlled `LankaProvider`. On a switch it writes the cookie, then `router.replace`s the same path for the new locale, keeping query and hash (`router.refresh()` with `"never"`). Extra props: `localePrefix`, `prefixes`, `cookieName` (`false` for none), `cookieMaxAge`, `onLocaleChange` (replaces the navigation), `syncHtmlLang`. Imports `next/navigation.js` so Node ESM resolves it. 100 % coverage gate, as in the other packages.
+- **Example:** `examples/next-app-router` (private): Next.js 16.4, next-intl 4.16, React 19. URLs are `/`, `/si`, `/ta` (`as-needed` with custom prefixes). Next.js 16 names the middleware `proxy.ts`. Locale comes from `next/root-params` in `i18n/request.ts` (next-intl deprecated `setRequestLocale`/`requestLocale`); pages read it with `getLocale()`. Pages are statically generated per locale except `/demo/unicode`, which reads `?text=` from a plain GET form. Extra: `/api/greeting` route handler shows `getLocaleFromRequest`. The input demo preloads its scheme and sets `data-ready`; a `HydrationMarker` lets the tests wait for hydration.
+- **Playwright:** 120 tests in Chromium, Firefox, WebKit, Pixel 7 and iPhone 15 against `next start`. The `page` fixture fails on any `console.error`, hydration warning or page error, except cancelled requests reported by Firefox (font) and WebKit (`?_rsc=` prefetch). Covers every route in every locale, locale switching (URL, `<html lang>`, text, cookie, next visit), nav links, server formatting, the Unicode form, Singlish/Tanglish typing with Backspace and Escape, and the route handler.
+- **CI:** new `e2e` job builds the example and runs the suite (one retry in CI). The Node 22/24/26 job also runs `next build` and `next typegen && tsc` through `pnpm build` and `pnpm typecheck`.
+- **Messages:** the Sinhala and Tamil strings are samples, not reviewed by native speakers.
 
 ### Exit gate
 
-- `next build` passes; Playwright suite green in CI; zero hydration warnings.
+- [x] `next build` passes; zero hydration warnings (Playwright, all five projects, local run).
+- [ ] Playwright suite green in CI (first run on this PR).
 
 ---
 
