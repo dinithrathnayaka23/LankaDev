@@ -1,0 +1,10 @@
+{
+  "$comment": "Library sources only: no Node or test globals. Used by tsup (d.ts) and the first typecheck pass.",
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": []
+  },
+  "include": ["src"],
+  "exclude": ["src/**/*.test.ts", "src/**/*.test.tsx"]
+}
