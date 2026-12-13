@@ -3,6 +3,7 @@
  * Does not include the Tamil scheme.
  *
  * @packageDocumentation
+ * @module @lankadev/transliteration/sinhala
  */
 import { createIncremental } from "../incremental.js";
 import { singlishEngine } from "../schemes/singlish.js";

@@ -3,6 +3,7 @@
  * The build adds a `"use client"` directive to every output file (ADR-0006).
  *
  * @packageDocumentation
+ * @module @lankadev/next/client
  */
 
 export { LankaNextProvider, type LankaNextProviderProps } from "./LankaNextProvider.js";
