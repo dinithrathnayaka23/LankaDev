@@ -210,6 +210,19 @@ return (
 - Undo (Ctrl/Cmd+Z) does not step back through converted words: the browser cannot see edits made
   by the component.
 
+## Typography presets (optional)
+
+```ts
+import "@lankadev/react/styles.css";
+```
+
+CSS variables and two `:lang()` rules only: Sinhala and Tamil text gets a font stack that starts with
+Noto Sans Sinhala / Noto Sans Tamil, and line heights of 1.7 (Sinhala) and 1.6 (Tamil). Override
+`--lanka-font-sinhala`, `--lanka-font-tamil`, `--lanka-line-height-sinhala` or
+`--lanka-line-height-tamil` on `:root` or any container. No fonts are bundled: load Noto yourself
+(for example with `next/font` or Fontsource; both are SIL OFL 1.1). See the
+[Typography guide](https://dinithrathnayaka23.github.io/LankaDev/guide/typography).
+
 ## License
 
 MIT
