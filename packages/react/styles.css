@@ -1,0 +1,28 @@
+/*
+ * @lankadev/react/styles.css — optional typography presets for Sinhala and Tamil.
+ *
+ * CSS variables plus two :lang() rules, nothing else. LankaDev ships no fonts: the stacks name
+ * Noto Sans Sinhala / Noto Sans Tamil (SIL Open Font License 1.1) first, then fonts that come with
+ * Windows (Iskoola Pota, Latha, Nirmala UI) and Apple systems (Sinhala/Tamil Sangam MN).
+ * Load the Noto fonts yourself (for example with next/font or Fontsource) for a consistent look.
+ *
+ * Override any variable on :root or on a container. :lang(si) also matches lang="si-LK".
+ */
+:root {
+  --lanka-font-sinhala:
+    "Noto Sans Sinhala", "Iskoola Pota", "Nirmala UI", "Sinhala Sangam MN", sans-serif;
+  --lanka-font-tamil: "Noto Sans Tamil", "Latha", "Nirmala UI", "Tamil Sangam MN", sans-serif;
+  /* Sinhala vowel signs reach far above and below the line; Tamil needs a little less room. */
+  --lanka-line-height-sinhala: 1.7;
+  --lanka-line-height-tamil: 1.6;
+}
+
+:lang(si) {
+  font-family: var(--lanka-font-sinhala);
+  line-height: var(--lanka-line-height-sinhala);
+}
+
+:lang(ta) {
+  font-family: var(--lanka-font-tamil);
+  line-height: var(--lanka-line-height-tamil);
+}
