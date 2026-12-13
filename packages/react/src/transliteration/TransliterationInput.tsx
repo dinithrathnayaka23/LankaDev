@@ -12,24 +12,24 @@ import {
   type UseTransliterationOptions,
 } from "./useTransliteration.js";
 
-type NativeProps<A> = Omit<A, "value" | "defaultValue" | "onChange">;
-
 /**
  * Props for {@link TransliterationInput}: the hook's options plus native `<input>` props, or
  * native `<textarea>` props (such as `rows`) with `as="textarea"`.
  */
 export type TransliterationInputComponentProps = UseTransliterationOptions &
   (
-    | (NativeProps<InputHTMLAttributes<HTMLInputElement>> & {
+    | (Omit<InputHTMLAttributes<HTMLInputElement>, "value" | "defaultValue" | "onChange"> & {
         /** Render a `<textarea>` instead of an `<input>`. Default `"input"`. */
         as?: "input" | undefined;
       })
-    | (NativeProps<TextareaHTMLAttributes<HTMLTextAreaElement>> & { as: "textarea" })
+    | (Omit<TextareaHTMLAttributes<HTMLTextAreaElement>, "value" | "defaultValue" | "onChange"> & {
+        as: "textarea";
+      })
   );
 
 /** The props as one shape, for picking out the handlers. */
 type AnyFieldProps = UseTransliterationOptions &
-  NativeProps<InputHTMLAttributes<TransliterationElement>> & {
+  Omit<InputHTMLAttributes<TransliterationElement>, "value" | "defaultValue" | "onChange"> & {
     as?: "input" | "textarea" | undefined;
   };
 
