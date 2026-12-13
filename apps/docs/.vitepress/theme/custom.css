@@ -1,0 +1,30 @@
+/*
+ * The docs site uses @lankadev/react/styles.css and overrides only the font names: Fontsource
+ * registers the variable fonts as "Noto Sans Sinhala Variable" and "Noto Sans Tamil Variable".
+ */
+:root {
+  --lanka-font-sinhala:
+    "Noto Sans Sinhala Variable", "Noto Sans Sinhala", "Iskoola Pota", "Nirmala UI",
+    "Sinhala Sangam MN", sans-serif;
+  --lanka-font-tamil:
+    "Noto Sans Tamil Variable", "Noto Sans Tamil", "Latha", "Nirmala UI", "Tamil Sangam MN",
+    sans-serif;
+  --vp-c-brand-1: #8d153a;
+  --vp-c-brand-2: #a8224d;
+  --vp-c-brand-3: #8d153a;
+  --vp-c-brand-soft: rgba(141, 21, 58, 0.14);
+}
+
+.dark {
+  --vp-c-brand-1: #f08aa6;
+  --vp-c-brand-2: #e8708f;
+  --vp-c-brand-3: #a8224d;
+  --vp-c-brand-soft: rgba(240, 138, 166, 0.16);
+}
+
+/* Sinhala and Tamil text without a lang attribute still falls back to the Noto fonts. */
+:root {
+  --vp-font-family-base:
+    "Inter", "Noto Sans Sinhala Variable", "Noto Sans Tamil Variable", ui-sans-serif, system-ui,
+    sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+}
