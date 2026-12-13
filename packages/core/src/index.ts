@@ -6,6 +6,7 @@
  * `@lankadev/core/formatting` entry point.
  *
  * @packageDocumentation
+ * @module @lankadev/core
  */
 
 export { createLankaConfig, isConfiguredLocale } from "./config.js";

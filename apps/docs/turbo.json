@@ -1,0 +1,21 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "extends": ["//"],
+  "tasks": {
+    "build": {
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "!api/**",
+        "$TURBO_ROOT$/docs/guides/**",
+        "$TURBO_ROOT$/docs/transliteration/**",
+        "$TURBO_ROOT$/docs/formatting.md",
+        "$TURBO_ROOT$/docs/unicode.md",
+        "$TURBO_ROOT$/packages/*/README.md",
+        "$TURBO_ROOT$/packages/*/typedoc.json",
+        "$TURBO_ROOT$/packages/react/styles.css"
+      ],
+      "outputs": [".vitepress/dist/**"],
+      "env": ["DOCS_BASE"]
+    }
+  }
+}

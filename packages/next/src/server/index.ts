@@ -5,6 +5,7 @@
  * Routing is left to next-intl (ADR-0002): compose its middleware with your LankaDev config.
  *
  * @packageDocumentation
+ * @module @lankadev/next/server
  */
 
 export {

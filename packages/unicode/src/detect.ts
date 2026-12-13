@@ -72,7 +72,7 @@ export function detectScript(text: string): DetectedScript {
 }
 
 /** Scripts counted as letters by {@link analyzeScripts}. */
-type LetterScript = "sinhala" | "tamil" | "latin" | "other";
+export type LetterScript = "sinhala" | "tamil" | "latin" | "other";
 
 /** Result of {@link detectScript}. */
 export type DetectedScript = LetterScript | "mixed" | "unknown";

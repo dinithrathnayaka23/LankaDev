@@ -32,6 +32,7 @@ LankaDev does **not** replace your i18n library. It works alongside [i18next](ht
 
 ## Documentation
 
+- [Documentation site](https://dinithrathnayaka23.github.io/LankaDev/) with a live playground
 - [Quick start with i18next](docs/guides/i18next.md)
 - [Next.js App Router with next-intl](docs/guides/nextjs-app-router.md)
 - [Implementation plan](docs/IMPLEMENTATION_PLAN.md)

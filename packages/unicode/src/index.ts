@@ -13,6 +13,7 @@ export {
   detectScript,
   MIXED_SCRIPT_THRESHOLD,
   type DetectedScript,
+  type LetterScript,
   type ScriptBreakdown,
 } from "./detect.js";
 export {

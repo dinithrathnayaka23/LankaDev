@@ -5,6 +5,7 @@
  * `@lankadev/transliteration/sinhala` or `@lankadev/transliteration/tamil` to ship only one.
  *
  * @packageDocumentation
+ * @module @lankadev/transliteration
  */
 import { createIncremental } from "./incremental.js";
 import { singlishEngine } from "./schemes/singlish.js";

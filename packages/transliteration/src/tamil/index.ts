@@ -3,6 +3,7 @@
  * Does not include the Sinhala scheme.
  *
  * @packageDocumentation
+ * @module @lankadev/transliteration/tamil
  */
 import { createIncremental } from "../incremental.js";
 import { tanglishEngine } from "../schemes/tanglish.js";

@@ -7,6 +7,7 @@
  * Node.js and browser versions — see `docs/formatting.md`.
  *
  * @packageDocumentation
+ * @module @lankadev/core/formatting
  */
 
 export { formatLKR } from "./currency.js";

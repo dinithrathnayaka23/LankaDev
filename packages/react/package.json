@@ -23,7 +23,9 @@
     "directory": "packages/react"
   },
   "type": "module",
-  "sideEffects": false,
+  "sideEffects": [
+    "*.css"
+  ],
   "exports": {
     ".": {
       "import": {
@@ -35,13 +37,15 @@
         "default": "./dist/index.cjs"
       }
     },
+    "./styles.css": "./styles.css",
     "./package.json": "./package.json"
   },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.cts",
   "files": [
-    "dist"
+    "dist",
+    "styles.css"
   ],
   "engines": {
     "node": ">=22"
@@ -55,8 +59,8 @@
     "dev": "tsup --watch",
     "test": "vitest run --coverage",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit",
-    "check:package": "publint --strict && attw --pack . --profile node16",
+    "typecheck": "tsc --noEmit -p tsconfig.lib.json && tsc --noEmit",
+    "check:package": "publint --strict && attw --pack . --profile node16 --exclude-entrypoints styles.css",
     "clean": "node -e \"for (const d of ['dist','coverage','.turbo']) require('node:fs').rmSync(d,{recursive:true,force:true})\""
   },
   "dependencies": {

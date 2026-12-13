@@ -9,3 +9,13 @@ CHANGELOG.md
 test-results
 playwright-report
 blob-report
+# Docs site: generated pages and build output (apps/docs/.gitignore)
+apps/docs/api
+apps/docs/reference
+apps/docs/guide/i18next.md
+apps/docs/guide/nextjs.md
+apps/docs/guide/react.md
+apps/docs/guide/formatting.md
+apps/docs/guide/unicode.md
+apps/docs/.vitepress/cache
+apps/docs/.vitepress/dist

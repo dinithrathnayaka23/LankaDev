@@ -882,7 +882,7 @@ messages/{en-LK,si-LK,ta-LK}.json
 
 ### Tasks
 
-- [ ] `@lankadev/react/styles.css` (optional import) — CSS variables only:
+- [x] `@lankadev/react/styles.css` (optional import) — CSS variables only:
   ```css
   :root {
     --lanka-font-sinhala: "Noto Sans Sinhala", "Iskoola Pota", "Nirmala UI", sans-serif;
@@ -900,13 +900,26 @@ messages/{en-LK,si-LK,ta-LK}.json
   }
   ```
   (Verify line-height values visually; document font licenses — Noto = OFL.)
-- [ ] `apps/docs` (VitePress): Quick start, React guide, Next.js guide, i18next/next-intl guides, Transliteration guide (scheme tables auto-generated from `getSchemeTable`), Unicode guide, Typography guide, API reference (TypeDoc → markdown), Troubleshooting, FAQ, Limitations.
-- [ ] Playground page: live `TransliterationInput`, `detectScript`, `formatLKR` — runs fully client-side.
-- [ ] Deploy docs (GitHub Pages or Vercel) from `main`.
+- [x] `apps/docs` (VitePress): Quick start, React guide, Next.js guide, i18next/next-intl guides, Transliteration guide (scheme tables auto-generated from `getSchemeTable`), Unicode guide, Typography guide, API reference (TypeDoc → markdown), Troubleshooting, FAQ, Limitations.
+- [x] Playground page: live `TransliterationInput`, `detectScript`, `formatLKR` — runs fully client-side.
+- [x] Deploy docs (GitHub Pages or Vercel) from `main`. (Workflow added; Pages must be enabled once, see As built.)
+
+### As built
+
+- **styles.css:** `packages/react/styles.css`, exported as `@lankadev/react/styles.css`; `sideEffects: ["*.css"]` so bundlers keep the import; `attw` skips the CSS entry. Font stacks add the Apple fonts (`Sinhala Sangam MN`, `Tamil Sangam MN`) to the sketch. A test checks the variables, the two `:lang()` rules and the package fields. `@lankadev/react` now splits `tsconfig.lib.json` from tests, like the other packages.
+- **Line heights checked:** Sinhala and Tamil samples rendered with the Noto variable fonts at 16 px in Chromium at 1.4–1.8. Sinhala signs of neighbouring lines almost touch at 1.4–1.5 and are clear at 1.7; Tamil is slightly tight at 1.5 and comfortable at 1.6. Defaults kept; the Typography guide records this and the OFL terms.
+- **Site:** `apps/docs` (private `@lankadev/docs`), VitePress 1.6 with local search, base `/LankaDev/`. Fonts are self-hosted with Fontsource (no font CDN). Pages written for the site: home, quick start, transliteration, typography, playground, troubleshooting, FAQ, limitations.
+- **One source per page:** the React, i18next, Next.js (the next-intl guide), formatting and Unicode guides and the two scheme references stay in `docs/` and `packages/react/README.md`. `scripts/sync-docs.mjs` copies them in at build time and rewrites relative links to site pages or GitHub (failing on a broken link). Copies are git-ignored.
+- **Scheme tables:** a VitePress data loader calls `getSchemeTable()` at build time; `SchemeTable.vue` groups the rows by kind.
+- **API reference:** TypeDoc 0.28 + typedoc-plugin-markdown + typedoc-vitepress-theme in packages mode, one `typedoc.json` per package. Entry modules are named after their import specifier with `@module`. `scripts/check-api.mjs` reads every entry point with the TypeScript compiler and fails the build if a public export (types included) has no page: 111 of 111 covered. Fixes found on the way: `LetterScript` is now exported from `@lankadev/unicode` (`DetectedScript` used it), and `TransliterationInput` props no longer reference an unexported helper type.
+- **Playground:** a React app (`TransliterationInput`, `detectScript`/`analyzeScripts`/`graphemeLength`/`toSearchKey`, `formatLKR` for all three locales) mounted by a client-only Vue component. Checked on a Pixel 7 viewport: Singlish typing converts, no horizontal scroll, no console errors.
+- **Deploy:** `.github/workflows/docs.yml` builds with Turbo and deploys to GitHub Pages on every push to `main`. The docs app also builds in the regular CI job (`pnpm build`), so dead links and missing API pages fail PRs.
 
 ### Exit gate
 
-- Docs site live; every public export appears in API reference; playground works on mobile.
+- [ ] Docs site live (enable GitHub Pages with source "GitHub Actions", then merge).
+- [x] Every public export appears in the API reference (`check-api.mjs`, enforced in the build).
+- [x] Playground works on mobile (Pixel 7 viewport, local check).
 
 ---
 
