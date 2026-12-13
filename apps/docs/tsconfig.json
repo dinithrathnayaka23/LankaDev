@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["node"]
+  },
+  "include": [".vitepress/**/*.ts", ".vitepress/**/*.tsx", "data/**/*.ts", "env.d.ts"],
+  "exclude": [".vitepress/cache", ".vitepress/dist"]
+}

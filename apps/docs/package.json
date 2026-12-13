@@ -1,0 +1,39 @@
+{
+  "name": "@lankadev/docs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "LankaDev documentation site (VitePress): guides, API reference and a live playground.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-docs.mjs",
+    "api": "typedoc",
+    "prepare-content": "pnpm run sync && pnpm run api",
+    "dev": "pnpm run prepare-content && vitepress dev",
+    "build": "pnpm run prepare-content && vitepress build && node scripts/check-api.mjs",
+    "preview": "vitepress preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans-sinhala": "5.3.1",
+    "@fontsource-variable/noto-sans-tamil": "5.3.1",
+    "@lankadev/core": "workspace:*",
+    "@lankadev/react": "workspace:*",
+    "@lankadev/transliteration": "workspace:*",
+    "@lankadev/unicode": "workspace:*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@lankadev/next": "workspace:*",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typedoc": "0.28.20",
+    "typedoc-plugin-markdown": "4.14.1",
+    "typedoc-vitepress-theme": "1.1.4",
+    "typescript": "6.0.3",
+    "vitepress": "1.6.4",
+    "vue": "3.5.47"
+  }
+}
