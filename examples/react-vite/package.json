@@ -16,7 +16,7 @@
     "@lankadev/core": "workspace:*",
     "@lankadev/react": "workspace:*",
     "@lankadev/unicode": "workspace:*",
-    "i18next": "27.2.11",
+    "i18next": "27.2.14",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-i18next": "18.0.3"
